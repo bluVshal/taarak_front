@@ -15,6 +15,8 @@ This is the cashier's side of a shop loyalty card. The cashier scans a customer'
 
 To see both sides, [open the app](https://taarakmobile.vercel.app) in another tab. Copy your card number from the app and paste it into the till.
 
+**[Read how the whole project works](https://github.com/bluVshal/taarak_back/blob/main/docs/HOW-IT-WORKS.md)**
+
 ## The three parts
 
 | Part | What it does |
