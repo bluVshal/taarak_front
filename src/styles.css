@@ -87,9 +87,8 @@ fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
 .recent li > :nth-child(even) { text-align: right; }
 
 .scanner { position: fixed; inset: 0; background: rgb(43 18 24 / 0.75); display: grid; place-items: center; padding: 1rem; z-index: 10; }
-.scanner__box { position: relative; background: var(--paper); border-radius: var(--radius); padding: 1rem; width: min(520px, 100%); display: grid; gap: 0.75rem; justify-items: center; }
-.scanner video { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; background: #000; }
-.scanner__frame { position: absolute; top: 1rem; left: 1rem; right: 1rem; aspect-ratio: 4 / 3; border: 4px solid var(--gold); border-radius: 10px; pointer-events: none; }
+.scanner__box { position: relative; background: var(--paper); border-radius: var(--radius); padding: 1rem; width: min(720px, 100%); display: grid; gap: 0.75rem; justify-items: center; }
+.scanner video { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 10px; background: #000; }
 .scanner p { margin: 0; }
 
 @media (max-width: 860px) { .till__body { grid-template-columns: 1fr; } }
