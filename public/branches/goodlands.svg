@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustration of the Goodlands shop">
+  <rect width="800" height="500" fill="#fbe3a6"/>
+  <rect x="60" y="110" width="680" height="300" fill="#9a4b12"/>
+  <rect x="60" y="110" width="680" height="60" fill="#2b0a14"/>
+  <text x="400" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="4" fill="#d9a441">TAARAK RAMDAS</text>
+  <path d="M99.2 400V250q0-44.8 44.8-55.552q44.8 10.751999999999999 44.8 55.552V400z" fill="#fbf1dd" stroke="#d9a441" stroke-width="6"/>
+    <path d="M144 290l16.128 110h-32.256z" fill="#1f7a5c"/>
+    <circle cx="144" cy="275" r="8.064" fill="#e7b98a"/><path d="M227.2 400V250q0-44.8 44.8-55.552q44.8 10.751999999999999 44.8 55.552V400z" fill="#fbf1dd" stroke="#d9a441" stroke-width="6"/>
+    <path d="M272 290l16.128 110h-32.256z" fill="#c2185b"/>
+    <circle cx="272" cy="275" r="8.064" fill="#e7b98a"/><path d="M355.2 400V250q0-44.8 44.8-55.552q44.8 10.751999999999999 44.8 55.552V400z" fill="#fbf1dd" stroke="#d9a441" stroke-width="6"/>
+    <path d="M400 290l16.128 110h-32.256z" fill="#1f7a5c"/>
+    <circle cx="400" cy="275" r="8.064" fill="#e7b98a"/><path d="M483.2 400V250q0-44.8 44.8-55.552q44.8 10.751999999999999 44.8 55.552V400z" fill="#fbf1dd" stroke="#d9a441" stroke-width="6"/>
+    <path d="M528 290l16.128 110h-32.256z" fill="#c2185b"/>
+    <circle cx="528" cy="275" r="8.064" fill="#e7b98a"/><path d="M611.2 400V250q0-44.8 44.8-55.552q44.8 10.751999999999999 44.8 55.552V400z" fill="#fbf1dd" stroke="#d9a441" stroke-width="6"/>
+    <path d="M656 290l16.128 110h-32.256z" fill="#1f7a5c"/>
+    <circle cx="656" cy="275" r="8.064" fill="#e7b98a"/>
+  <rect x="0" y="410" width="800" height="90" fill="#c9b79c"/>
+  <path d="M0 410h800" stroke="#a8916f" stroke-width="4"/>
+  <text x="400" y="468" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#5c4630">Goodlands</text>
+</svg>

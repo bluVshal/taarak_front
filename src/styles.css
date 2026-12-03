@@ -1,0 +1,95 @@
+/* Taarak Ramdas till: maroon and gold, like a bandhani saree. */
+:root {
+  --maroon: #5b0f24;
+  --maroon-dark: #3f0918;
+  --gold: #d9a441;
+  --gold-soft: #f7ead0;
+  --ivory: #fffaf1;
+  --paper: #ffffff;
+  --ink: #2b1218;
+  --muted: #6f5560;
+  --line: #eadfd0;
+  --green: #1f6b4f;
+  --green-bg: #e2f1ea;
+  --error: #9b1c2c;
+  --error-bg: #fbe3e5;
+  --radius: 14px;
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--ivory); color: var(--ink); font: 16px/1.55 'Inter Variable', system-ui, sans-serif; }
+h1, h2, .brand { font-family: 'Playfair Display Variable', Georgia, serif; font-weight: 650; line-height: 1.15; margin: 0 0 0.75rem; }
+h1 { font-size: clamp(1.7rem, 3.5vw, 2.3rem); }
+h2 { font-size: 1.25rem; }
+img { display: block; max-width: 100%; height: auto; }
+.muted { color: var(--muted); }
+.small { font-size: 0.875rem; }
+.error { color: var(--error); }
+.lead { color: var(--muted); font-size: 1.1rem; max-width: 60ch; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 6px; }
+
+.demo-banner { background: var(--maroon-dark); color: var(--gold-soft); text-align: center; font-size: 0.875rem; padding: 0.5rem 1rem; }
+
+/* Sign in */
+.signin { width: min(1080px, 100% - 2.5rem); margin: 3rem auto; }
+.branches { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+.branch { text-align: left; font: inherit; color: inherit; padding: 0 0 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); overflow: hidden; cursor: pointer; display: flex; flex-direction: column; gap: 0.2rem; }
+.branch > span { padding-inline: 1rem; }
+.branch__name { font-family: 'Playfair Display Variable', Georgia, serif; font-size: 1.25rem; font-weight: 650; margin-top: 0.75rem; }
+.branch:hover { border-color: var(--gold); }
+.branch:disabled { opacity: 0.6; cursor: wait; }
+.open { color: var(--green); font-weight: 600; }
+.closed { color: var(--muted); }
+
+/* Till */
+.till__bar { display: flex; gap: 1rem; align-items: center; justify-content: space-between; background: var(--maroon); color: #fff; padding: 0.9rem 1.5rem; flex-wrap: wrap; }
+.brand { color: var(--gold); font-size: 1.35rem; margin: 0; }
+.till__bar .link-button { color: var(--gold-soft); }
+.till__body { display: grid; grid-template-columns: 1fr 340px; gap: 1.5rem; width: min(1180px, 100% - 2.5rem); margin: 1.5rem auto 3rem; align-items: start; }
+.panel { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
+.field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 1rem; }
+.field > span { font-weight: 600; }
+input { font: inherit; font-size: 1.25rem; padding: 0.7rem 0.9rem; border: 1px solid var(--line); border-radius: 10px; background: var(--ivory); width: 100%; }
+input:disabled, .redeem button:disabled { opacity: 0.5; cursor: not-allowed; }
+input[aria-invalid='true'] { border-color: var(--error); }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.actions { display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap; margin-top: 0.5rem; }
+.button { font: 600 1rem 'Inter Variable', system-ui, sans-serif; background: var(--maroon); color: #fff; border: 2px solid var(--maroon); border-radius: 999px; padding: 0.7rem 1.4rem; cursor: pointer; }
+.button:hover { background: var(--maroon-dark); }
+.button:disabled { opacity: 0.45; cursor: not-allowed; }
+.button--quiet { background: transparent; color: var(--maroon); }
+.button--quiet:hover { background: var(--gold-soft); }
+.link-button { background: none; border: 0; padding: 0; font: inherit; color: var(--maroon); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.note { background: var(--gold-soft); border-radius: 10px; padding: 0.75rem 1rem; margin: 1rem 0 0; }
+.note p { margin: 0.2rem 0; }
+.note--error { background: var(--error-bg); color: var(--error); }
+
+.member { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; align-items: center; border-bottom: 1px solid var(--line); margin-bottom: 1.25rem; padding-bottom: 1rem; }
+.member > div { flex: 1 1 14rem; }
+.member h1 { margin-bottom: 0.2rem; }
+.member p { margin: 0; }
+.tier { font-weight: 650; border-radius: 999px; padding: 0.25rem 0.9rem; }
+.tier--silver { background: #e6e8ec; color: #3d4450; }
+.tier--gold { background: #f6dfa4; color: #6a4700; }
+.tier--platinum { background: #2b2f3a; color: #f1f4fb; }
+.balance strong { font-size: 1.4rem; }
+.redeem { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.redeem button { font: 600 1rem 'Inter Variable', sans-serif; padding: 0.5rem 1rem; border: 1px solid var(--line); background: var(--ivory); color: var(--ink); border-radius: 999px; cursor: pointer; }
+.redeem button[aria-pressed='true'] { background: var(--maroon); border-color: var(--maroon); color: #fff; }
+.totals { margin: 1.25rem 0; border-top: 1px solid var(--line); }
+.totals > div { display: flex; justify-content: space-between; padding: 0.4rem 0; }
+.totals dd { margin: 0; font-variant-numeric: tabular-nums; }
+.totals__pay { font-size: 1.4rem; font-weight: 650; border-top: 1px solid var(--line); }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.8rem; font-weight: 600; color: var(--green); margin: 0 0 0.5rem; }
+.tier-up { background: #f6dfa4; color: #6a4700; font-weight: 650; padding: 0.6rem 1rem; border-radius: 10px; }
+.recent { list-style: none; padding: 0; margin: 0; }
+.recent li { display: grid; grid-template-columns: 1fr auto; padding: 0.55rem 0; border-bottom: 1px solid var(--line); }
+.recent li > :nth-child(even) { text-align: right; }
+
+.scanner { position: fixed; inset: 0; background: rgb(43 18 24 / 0.75); display: grid; place-items: center; padding: 1rem; z-index: 10; }
+.scanner__box { position: relative; background: var(--paper); border-radius: var(--radius); padding: 1rem; width: min(520px, 100%); display: grid; gap: 0.75rem; justify-items: center; }
+.scanner video { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; background: #000; }
+.scanner__frame { position: absolute; top: 1rem; left: 1rem; right: 1rem; aspect-ratio: 4 / 3; border: 4px solid var(--gold); border-radius: 10px; pointer-events: none; }
+.scanner p { margin: 0; }
+
+@media (max-width: 860px) { .till__body { grid-template-columns: 1fr; } }

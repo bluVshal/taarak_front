@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustration of the Curepipe shop">
+  <rect width="800" height="500" fill="#cfe0e6"/>
+  <rect x="60" y="110" width="680" height="300" fill="#2f4f5f"/>
+  <rect x="60" y="110" width="680" height="60" fill="#2b0a14"/>
+  <text x="400" y="152" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="4" fill="#d9a441">TAARAK RAMDAS</text>
+  <path d="M130.66666666666669 400V250q0-56 56-69.44q56 13.44 56 69.44V400z" fill="#fbf1dd" stroke="#d9a441" stroke-width="6"/>
+    <path d="M186.66666666666669 290l20.16 110h-40.32z" fill="#1f7a5c"/>
+    <circle cx="186.66666666666669" cy="275" r="10.08" fill="#e7b98a"/><path d="M344 400V250q0-56 56-69.44q56 13.44 56 69.44V400z" fill="#fbf1dd" stroke="#d9a441" stroke-width="6"/>
+    <path d="M400 290l20.16 110h-40.32z" fill="#c2185b"/>
+    <circle cx="400" cy="275" r="10.08" fill="#e7b98a"/><path d="M557.3333333333334 400V250q0-56 56-69.44q56 13.44 56 69.44V400z" fill="#fbf1dd" stroke="#d9a441" stroke-width="6"/>
+    <path d="M613.3333333333334 290l20.16 110h-40.32z" fill="#1f7a5c"/>
+    <circle cx="613.3333333333334" cy="275" r="10.08" fill="#e7b98a"/>
+  <rect x="0" y="410" width="800" height="90" fill="#c9b79c"/>
+  <path d="M0 410h800" stroke="#a8916f" stroke-width="4"/>
+  <text x="400" y="468" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#5c4630">Curepipe</text>
+</svg>
